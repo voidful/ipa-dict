@@ -4,6 +4,8 @@ This project aims to provide a series of dictionaries consisting of wordlists wi
 
 The dictionary data is available in a number of human- and machine-readable [formats](#formats), in order to make it as useful as possible for various other [applications](#applications).
 
+Choose a language file from [data](data) and inspect a word with several pronunciations before importing the full list. Keep the language identifier with the spelling, retain every pronunciation and verify that IPA combining marks survive a save and reload. See the [license](LICENSE) before redistribution.
+
 ## Background
 
 There is no existing central, standardized location for checking the correspondence between orthography and pronunciation in any given language.
